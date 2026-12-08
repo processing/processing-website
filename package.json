@@ -114,5 +114,20 @@
         ]
       }
     }
+  },
+  "overrides": {
+    "msgpackr": "^1.11.5"
+  },
+  "allowScripts": {
+    "sharp@0.34.5": true,
+    "sharp@0.30.7": true,
+    "lmdb@2.5.2": true,
+    "lmdb@2.5.3": true,
+    "msgpackr-extract@2.1.2": true,
+    "@parcel/watcher@2.0.5": true,
+    "fsevents@2.3.3": true,
+    "esbuild@0.27.3": true,
+    "gatsby@4.22.0": true,
+    "gatsby-cli@4.22.0": true
   }
 }
