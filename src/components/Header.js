@@ -11,7 +11,7 @@ const Header = ({ siteTitle, scrolled }) => {
   const data = useStaticQuery(graphql`
     query {
       banner: file(
-        name: { eq: "downtime_banner" }
+        name: { eq: "donate_banner" }
         sourceInstanceName: { eq: "sitewide" }
       ) {
         name
