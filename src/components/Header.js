@@ -19,6 +19,8 @@ const Header = ({ siteTitle, scrolled }) => {
           visible
           url
           text
+          heading
+          buttonText
         }
       }
     }
