@@ -55,7 +55,7 @@
     "gatsby-theme-i18n": "^3.0.0",
     "gatsby-theme-i18n-react-intl": "^3.0.0",
     "gatsby-transformer-json": "^4.22.0",
-    "gatsby-transformer-remark": "^5.22.0",
+    "gatsby-transformer-remark": "^6.16.0",
     "gatsby-transformer-sharp": "^4.22.0",
     "highlight.js": "^11.6.0",
     "postcss": "^8.4.16",
